@@ -31,8 +31,7 @@ Using the Authentication Tokens
 After choosing your request method and inputting your resource API URL e.g https://floating-hollows-10589.herokuapp.com/api/v1/sales, in postman input tabs, do the following;
 * choose KEY as Authorization and VALUE starting with JWT followed by your previously copied token
 (e.g JWT eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NDAxMjE3MTEsImlkZW50aXR5IjoyLCJuYmYiOjE1NDAxMjE3MTEsImV4cCI6MTU0MDEyMjAxMX0.FOWFA7HIuGz9y9Y56FrNS6S46b5zB2VvWEBkjz74CF)
-* Press the blue Send button
-The output should pop out as JSON 
+* Press the blue Send button. The output should pop out as JSON 
   
  Consuming the API
  =================
