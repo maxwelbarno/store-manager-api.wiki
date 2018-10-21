@@ -14,17 +14,17 @@ Generating Authentication Tokens
 2. In the tabs, 
 * Choose Headers and input Content-Type as KEY and application/json as VALUE. 
 * Go to Body tab, click "raw" radio button and choose JSON(application/json) in the drop-down button. 
-* Enter your username and password as 
+* Enter your username and password as either
 _{_
 	_"username":"user",_
 	_"password":"user123"_
 _}_
-_or_
+or
 _{_
 	_"username":"admin",_
 	_"password":"admin123"_
 _}_
-* Press the blue Send button and the Authentication token wil pop up in the form below. Copy it without the opening and closing quotes
+* Press the blue Send button and the Authentication token will pop up in the form below. Copy it without the opening and closing quotes
 
 Using the Authentication Tokens
 ==================================
