@@ -12,15 +12,15 @@ Generating Authentication Tokens
 =================================
 1. Using postman POST, enter the URL https://floating-hollows-10589.herokuapp.com/auth 
 2. In the tabs, choose Headers and input Content-Type as KEY and application/json as VALUE. Go to Body tab, click "raw" radio button and choose JSON(application/json) in the drop-down button. Enter your username and password as 
-{
-	"username":"user",
-	"password":"user123"
-}
-or
-{
-	"username":"admin",
-	"password":"admin123"
-}
+_{_
+	_"username":"user",_
+	_"password":"user123"_
+_}_
+_or_
+_{_
+	_"username":"admin",_
+	_"password":"admin123"_
+_}_
 Press the blue Send button and the Authentication token wil pop up in the form below. Copy it without the opening and closing quotes
 
 Using the Authentication Tokens
